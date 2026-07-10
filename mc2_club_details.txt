@@ -1,0 +1,194 @@
+--- Page 1 ---
+MC²  –  Management  &  Consulting  Club  
+Website  Product  Requirements  
+Document
+ 
+(PRD)
+ 
+   
+1.  Project  Vision  Build  the  official  digital  presence  of  MC²,  the  Management  &  Consulting  Club  of  the  School  
+of
+ 
+Engineering,
+ 
+JNU.
+ 
+The
+ 
+website
+ 
+should
+ 
+inspire
+ 
+students,
+ 
+showcase
+ 
+credibility,
+ 
+highlight
+ 
+leadership,
+ 
+events,
+ 
+industry
+ 
+collaborations,
+ 
+and
+ 
+simplify
+ 
+recruitment.
+ 
+ 
+ 
+2.  Objectives  
+Increase  awareness,  attract  members,  showcase  events  and  projects,  strengthen  brand  
+identity,
+ 
+and
+ 
+provide
+ 
+a
+ 
+professional
+ 
+platform
+ 
+for
+ 
+industry
+ 
+partners.
+ 
+3.  Target  Audience  Students,  faculty,  industry  partners,  recruiters,  alumni,  guest  speakers,  and  prospective  
+collaborators.
+ 
+ 
+ 
+4.  Brand  Personality  
+Professional,  ambitious,  innovative,  collaborative,  student-led,  industry-oriented.  
+ 
+ 
+5.  Visual  Identity  
+Dark  theme,  blue/purple  gradients,  glassmorphism,  smooth  animations,  premium  
+typography,
+ 
+responsive
+ 
+design.
+ 
+6.  Sitemap  Home,  About,  Leadership,  Departments,  Events,  Gallery,  Join  Us,  Contact.  
+ 
+
+--- Page 2 ---
+7.  Navigation  Sticky  navbar,  mobile  hamburger  menu,  smooth  scrolling,  CTA  buttons.  
+ 
+8.  Hero  Section  Club  logo,  tagline,  Join  Us  button,  animated  background,  statistics,  scroll  indicator.  
+ 
+9.  About  Us  Mission,  vision,  story  of  MC²  becoming  official,  values.  
+ 
+10.  What  We  Do  Live  consulting  projects,  workshops,  seminars,  competitions,  college  event  management,  
+industry
+ 
+exposure.
+ 
+ 
+11.  Leadership  Profile  cards  for  Ramji  (Founding  President),  Samarth  Gupta  (Vice  President),  Devananda  
+SreeKumar
+ 
+(Secretary),
+ 
+faculty
+ 
+coordinator
+ 
+Dr.
+ 
+Deepak
+ 
+Sharma.
+ 
+12.  Departments  Consulting,  AI  &  Technology,  Operations,  Events,  Marketing,  Design,  Research  (expand  as  
+club
+ 
+grows).
+ 
+13.  Events  Club  Orientation  2025,  Think  to  Thrive,  Crossfade  with  gallery  and  impact  metrics.  
+14.  Crossfade  Spotlight  Explain  concept:  teams  of  10  from  each  cultural  club  competed  beyond  their  specialization;  
+~40
+ 
+participants;
+ 
+unofficial
+ 
+flagship
+ 
+event
+ 
+before
+ 
+official
+ 
+recognition.
+ 
+15.  Gallery  High-quality  images,  filters,  lightbox  view.  
+
+--- Page 3 ---
+16.  Achievements  Animated  counters:  members,  events,  workshops,  collaborations,  projects.  
+17.  Recruitment  Application  form,  interview  process,  FAQs,  timeline.  
+18.  Testimonials  Students,  faculty,  alumni,  industry  mentors.  
+19.  Contact  Leadership  contacts,  faculty  coordinator,  social  links,  map  if  applicable    
+20.  Footer  Quick  links,  copyright,  social  icons.  
+21.  Accessibility  Keyboard  navigation,  alt  text,  responsive  typography,  color  contrast.  
+22.  Performance  Lighthouse  >90,  lazy  loading,  optimized  images.  
+23.  SEO  Meta  tags,  structured  headings,  Open  Graph,  sitemap.xml.  
+24.  Tech  Stack  Next.js  or  React,  Tailwind  CSS,  Framer  Motion,  Firebase/Supabase,  Vercel.  
+25.  Animations  Scroll  reveals,  counters,  hover  cards,  timeline,  parallax,  glass  blur.  
+26.  Future  Roadmap  Member  portal,  blog,  project  showcase,  company  collaboration  dashboard.  
+27.  Content  Assets  
+
+--- Page 4 ---
+Logo,  leadership  photos,  event  photos,  testimonials,  partner  logos.  
+28.  Success  Metrics  Applications,  visitors,  event  registrations,  engagement.  
+29.  AI  Website  Builder  Prompt  Create  a  premium  university  club  website  with  modern  consulting  aesthetics,  immersive  
+animations,
+ 
+leadership
+ 
+cards,
+ 
+event
+ 
+timelines,
+ 
+gallery,
+ 
+responsive
+ 
+layout,
+ 
+and
+ 
+recruitment
+ 
+flow
+ 
+using
+ 
+all
+ 
+content
+ 
+in
+ 
+this
+ 
+PRD.
+ 
+ 
+
